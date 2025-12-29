@@ -1,0 +1,1 @@
+run 'playwright install chromium' after requirements
